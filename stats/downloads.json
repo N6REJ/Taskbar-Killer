@@ -3,12 +3,12 @@
   "owner": "N6REJ",
   "repo": "Taskbar-Killer",
   "visibility": "public",
-  "generatedAt": "2026-11-27T16:20:41.615Z",
+  "generatedAt": "2026-11-28T15:13:34.343Z",
   "stats": {
     "total": 87,
     "day": 0,
     "week": 0,
-    "month": 14
+    "month": 8
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 49,
+    "count": 50,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-28",
     "series": {
       "2026-10-10": 58,
       "2026-10-11": 58,
@@ -69,7 +69,8 @@
       "2026-11-24": 87,
       "2026-11-25": 87,
       "2026-11-26": 87,
-      "2026-11-27": 87
+      "2026-11-27": 87,
+      "2026-11-28": 87
     }
   },
   "profile": {
